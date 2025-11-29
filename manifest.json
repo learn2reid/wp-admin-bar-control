@@ -1,0 +1,30 @@
+{
+  "update_url": "https://clients2.google.com/service/update2/crx",
+  "manifest_version": 3,
+  "name": "Wordpress Admin Bar Control",
+  "short_name": "WP Admin Bar Hider",
+  "version": "1.0.0",
+  "description": "Hide & show the wordpress admin bar with one easy click!",
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "icons": {
+    "128": "img/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "19": "img/icon19_0.png",
+      "38": "img/icon38_0.png"
+    },
+    "default_title": "WP Admin Bar Hider"
+  },
+  "content_security_policy": {},
+  "host_permissions": [
+    "*://*/*"
+  ]
+}
